@@ -1,0 +1,4 @@
+technologies : 
+for databse - database 
+backend-python,flask framework 
+frontend -react 

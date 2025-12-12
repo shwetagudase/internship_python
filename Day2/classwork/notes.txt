@@ -1,0 +1,31 @@
+git --version   //verify version
+git clone "remote url"   //cloning data 
+cd (folder name )  //traverseing from 1 command to 2nd 
+cd ..   //backing to folder
+tab key   //autocomplete
+
+branching workclone...
+1.create a new branch 
+git checkout -b (branch name)   //create and switches the branch
+git branch     //listing all branches
+git checkout   //switch branches
+
+make changes.....
+add -> commit -> push
+git status   //checking status
+
+add stage files....
+git add file.txt   //@ SPECIFIC FILE 
+git add .       // for all 
+
+commiting changes.....
+git commit -m "msg"  
+
+push changes to github ....
+git push origin (branch name)
+git push      //only current branch pushing 
+
+
+
+
+

@@ -1,0 +1,13 @@
+def function1():
+    l1= [[11,22,33],[44,55,66],[77,88,99]]
+    print(l1)
+
+    for value in l1:
+        print(value)
+
+    l1.append([100,101,102])
+    l1.pop()
+    l1.remove([44,55,66])
+    print(l1)
+
+function1()

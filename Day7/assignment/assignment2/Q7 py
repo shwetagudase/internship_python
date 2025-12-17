@@ -1,0 +1,7 @@
+import math
+
+num = int(input("Enter the number:"))
+
+print(f"The square root of the number is = {math.sqrt(num)} ")
+
+print(f"the factorial of number is = {math.factorial(num)}")

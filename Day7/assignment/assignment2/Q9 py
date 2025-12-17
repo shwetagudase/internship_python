@@ -1,0 +1,9 @@
+subjects  = {
+    "maths" : [89,90,91],
+    "science" : [91,93,95],
+    "english" : [77,78,79],
+}
+
+for subject ,marks in subjects.items() :
+    print(subject ,"=" ,marks)
+
